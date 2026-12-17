@@ -39,7 +39,7 @@ com controle de acesso por nível de usuário e repositório auditável.
 
 ### 📁 Análise - Atacantes da Premier League
 Estudo exploratório em **Python** focado no desempenho, eficiência de finalização, pontaria e dependência ofensiva dos atacantes (`FW`) da **Premier League**, utilizando dados públicos do **FBref**.
-🔗 [Ver no GitHub](https://github.com/Debsmmaia/Beaba](https://github.com/Debsmmaia/analise_atacantes_premierleague))
+🔗 [Ver no GitHub](https://github.com/Debsmmaia/analise_atacantes_premierleague)
 
 ---
 
